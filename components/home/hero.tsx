@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { motion, useReducedMotion, type Variants } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/shared/container";
@@ -10,11 +10,10 @@ import { HeroIllustration } from "./hero-illustration";
 
 export function Hero() {
   const { t } = useLocale();
-  const shouldReduceMotion = useReducedMotion();
 
   const container: Variants = {
     hidden: {},
-    visible: { transition: { staggerChildren: shouldReduceMotion ? 0 : 0.12 } },
+    visible: { transition: { staggerChildren: 0.12 } },
   };
   const item: Variants = {
     hidden: { opacity: 0, y: 18 },
@@ -35,8 +34,8 @@ export function Hero() {
 
       <Container className="relative flex min-h-[88vh] flex-col items-center justify-center py-28 text-center sm:py-32">
         <motion.div
-          initial={shouldReduceMotion ? undefined : "hidden"}
-          animate={shouldReduceMotion ? undefined : "visible"}
+          initial="hidden"
+          animate="visible"
           variants={container}
           className="flex max-w-3xl flex-col items-center"
         >
@@ -84,8 +83,8 @@ export function Hero() {
         </motion.div>
 
         <motion.div
-          initial={shouldReduceMotion ? undefined : { opacity: 0 }}
-          animate={shouldReduceMotion ? undefined : { opacity: 1 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
           transition={{ delay: 0.9, duration: 0.6 }}
           className="absolute bottom-8 flex flex-col items-center gap-2 text-muted-foreground"
         >
