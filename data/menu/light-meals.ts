@@ -1,0 +1,145 @@
+import type { MenuItem } from "@/types/menu";
+
+export const lightMeals: MenuItem[] = [
+  {
+    slug: "caesar-salad",
+    categoryId: "light-meals",
+    price: 8000,
+    badges: ["popular"],
+    name: { en: "Caesar Salad", ku: "زەڵاتەی سیزەر", tr: "Sezar Salata" },
+    description: {
+      en: "Grilled chicken, romaine, parmesan, and croutons with Caesar dressing.",
+      ku: "مریشکی گرێلکراو، خس، پارمیزان و نانی تڕسکە لەگەڵ سۆسی سیزەر.",
+      tr: "Izgara tavuk, marul, parmesan ve kruton ile Sezar sos.",
+    },
+  },
+  {
+    slug: "chicken-sandwich",
+    categoryId: "light-meals",
+    price: 8500,
+    name: { en: "Chicken Sandwich", ku: "ساندویچی مریشک", tr: "Tavuklu Sandviç" },
+    description: {
+      en: "Grilled chicken breast with lettuce and herb mayo on toasted bread.",
+      ku: "سنگی مریشکی گرێلکراو لەگەڵ خس و مایۆنێزی گیایی لەسەر نانی تۆستکراو.",
+      tr: "Kızarmış ekmek üzerinde marul ve otlu mayonezle ızgara tavuk göğsü.",
+    },
+  },
+  {
+    slug: "club-sandwich",
+    categoryId: "light-meals",
+    price: 9000,
+    badges: ["popular"],
+    name: { en: "Club Sandwich", ku: "ساندویچی کلاب", tr: "Club Sandviç" },
+    description: {
+      en: "Triple-stacked bread with chicken, egg, tomato, and crisp lettuce.",
+      ku: "نانی سێ چینی پڕکراو بە مریشک، هێلکە، تەماتە و خسی تڕسکە.",
+      tr: "Tavuk, yumurta, domates ve çıtır marul ile üç katlı sandviç.",
+    },
+  },
+  {
+    slug: "grilled-cheese",
+    categoryId: "light-meals",
+    price: 6500,
+    badges: ["vegetarian"],
+    name: { en: "Grilled Cheese", ku: "پەنیری گرێلکراو", tr: "Izgara Peynirli Sandviç" },
+    description: {
+      en: "Golden toasted bread with two kinds of melted cheese.",
+      ku: "نانی تۆستکراوی زێڕین لەگەڵ دوو جۆر پەنیری تواوە.",
+      tr: "İki çeşit eriyen peynirle altın rengi kızarmış ekmek.",
+    },
+  },
+  {
+    slug: "wraps",
+    categoryId: "light-meals",
+    price: 8000,
+    name: { en: "Wraps", ku: "ڕاپ", tr: "Dürüm" },
+    description: {
+      en: "Grilled chicken, greens, and sauce rolled in a soft tortilla.",
+      ku: "مریشکی گرێلکراو، سەوزە و سۆس پێچراو لەناو تۆرتیلایەکی نەرم.",
+      tr: "Izgara tavuk, yeşillik ve sosla dürülmüş yumuşak tortilla.",
+    },
+  },
+  {
+    slug: "soup-of-the-day",
+    categoryId: "light-meals",
+    price: 6000,
+    badges: ["vegetarian"],
+    name: { en: "Soup of the Day", ku: "شۆربای ڕۆژ", tr: "Günün Çorbası" },
+    description: {
+      en: "A rotating seasonal vegetable soup, served warm with bread.",
+      ku: "شۆربایەکی وەرزیی سەوزە کە هەموو ڕۆژێک دەگۆڕدرێت، گەرم لەگەڵ نان.",
+      tr: "Her gün değişen mevsim sebze çorbası, ekmekle sıcak servis edilir.",
+    },
+  },
+  {
+    slug: "tuna-sandwich",
+    categoryId: "light-meals",
+    price: 8500,
+    name: { en: "Tuna Sandwich", ku: "ساندویچی تۆن", tr: "Ton Balıklı Sandviç" },
+    description: {
+      en: "Creamy tuna salad with celery and lemon on toasted bread.",
+      ku: "زەڵاتەی تۆنی کرێمی لەگەڵ کەرەفس و لیمۆ لەسەر نانی تۆستکراو.",
+      tr: "Kızarmış ekmek üzerinde kereviz ve limonlu kremalı ton balığı salatası.",
+    },
+  },
+  {
+    slug: "falafel-wrap",
+    categoryId: "light-meals",
+    price: 7500,
+    badges: ["vegetarian", "new"],
+    name: { en: "Falafel Wrap", ku: "ڕاپی فەلافڵ", tr: "Falafel Dürüm" },
+    description: {
+      en: "Crisp falafel, pickles, and tahini rolled in warm flatbread.",
+      ku: "فەلافڵی تڕسکە، تورشی و تەحینە پێچراو لەناو نانی گەرم.",
+      tr: "Çıtır falafel, turşu ve tahin ile sarılmış sıcak yufka.",
+    },
+  },
+  {
+    slug: "greek-salad",
+    categoryId: "light-meals",
+    price: 8000,
+    badges: ["vegetarian"],
+    name: { en: "Greek Salad", ku: "زەڵاتەی یۆنانی", tr: "Yunan Salatası" },
+    description: {
+      en: "Tomato, cucumber, olives, and feta with olive oil dressing.",
+      ku: "تەماتە، خیار، زەیتوون و پەنیری فێتا لەگەڵ سۆسی زەیتی زەیتوون.",
+      tr: "Domates, salatalık, zeytin ve feta peyniri, zeytinyağlı sosla.",
+    },
+  },
+  {
+    slug: "quinoa-bowl",
+    categoryId: "light-meals",
+    price: 8500,
+    badges: ["vegetarian", "new"],
+    name: { en: "Quinoa Bowl", ku: "کاسەی کینوا", tr: "Kinoa Kasesi" },
+    description: {
+      en: "Quinoa, roasted vegetables, and herbs with a lemon dressing.",
+      ku: "کینوا، سەوزەی برژاو و گیا لەگەڵ سۆسی لیمۆ.",
+      tr: "Kinoa, közlenmiş sebzeler ve otlar, limonlu sosla.",
+    },
+  },
+  {
+    slug: "margherita-toastie",
+    categoryId: "light-meals",
+    price: 7000,
+    badges: ["vegetarian"],
+    name: { en: "Margherita Toastie", ku: "تۆستی مارگەریتا", tr: "Margherita Tost" },
+    description: {
+      en: "Mozzarella, tomato, and basil pressed on crusty bread.",
+      ku: "مۆزەرێلا، تەماتە و ڕەیحان دەستەکراو لەسەر نانی توێکڵدار.",
+      tr: "Mozzarella, domates ve fesleğenle hazırlanan tost.",
+    },
+  },
+  {
+    slug: "lentil-soup",
+    categoryId: "light-meals",
+    price: 6000,
+    badges: ["vegetarian"],
+    name: { en: "Lentil Soup", ku: "شۆربای نیسک", tr: "Mercimek Çorbası" },
+    description: {
+      en: "A comforting classic, silky and lightly spiced.",
+      ku: "کلاسیکێکی ئارامبەخش، نەرم و کەمێک بۆنخۆش.",
+      tr: "Rahatlatıcı bir klasik, pürüzsüz ve hafif baharatlı.",
+    },
+  },
+];

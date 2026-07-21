@@ -1,0 +1,147 @@
+import type { MenuItem } from "@/types/menu";
+
+export const breakfast: MenuItem[] = [
+  {
+    slug: "avocado-toast",
+    categoryId: "breakfast",
+    price: 8000,
+    badges: ["popular", "vegetarian"],
+    name: { en: "Avocado Toast", ku: "تۆستی ئەڤۆکادۆ", tr: "Avokadolu Tost" },
+    description: {
+      en: "Sourdough toast topped with smashed avocado, chili, and lemon.",
+      ku: "تۆستی نانی ترشک ڕووپۆشکراو بە ئەڤۆکادۆی کوتراو، بیبەر و لیمۆ.",
+      tr: "Ezilmiş avokado, acı biber ve limonla süslenmiş ekşi mayalı tost.",
+    },
+  },
+  {
+    slug: "cheese-croissant",
+    categoryId: "breakfast",
+    price: 6500,
+    badges: ["vegetarian"],
+    name: { en: "Cheese Croissant", ku: "کرواسانی پەنیر", tr: "Peynirli Kruvasan" },
+    description: {
+      en: "A buttery croissant baked with melted cheese inside.",
+      ku: "کرواسانێکی کەرەیی برژاو لەگەڵ پەنیری تواوە لە ناوەوەیدا.",
+      tr: "İçinde eriyen peynirle pişirilmiş tereyağlı kruvasan.",
+    },
+  },
+  {
+    slug: "egg-sandwich",
+    categoryId: "breakfast",
+    price: 7000,
+    badges: ["vegetarian"],
+    name: { en: "Egg Sandwich", ku: "ساندویچی هێلکە", tr: "Yumurtalı Sandviç" },
+    description: {
+      en: "Soft-scrambled eggs and melted cheese on toasted brioche.",
+      ku: "هێلکەی نەرمی سوورکراوە و پەنیری تواوە لەسەر تۆستی بریۆش.",
+      tr: "Kızarmış brioche üzerinde yumuşak çırpılmış yumurta ve eriyen peynir.",
+    },
+  },
+  {
+    slug: "turkish-breakfast-plate",
+    categoryId: "breakfast",
+    price: 12000,
+    badges: ["popular", "vegetarian"],
+    name: { en: "Turkish Breakfast Plate", ku: "پلێتی نانی بەیانی تورکی", tr: "Türk Kahvaltı Tabağı" },
+    description: {
+      en: "Cheeses, olives, jams, honey, tomato, and cucumber, served with bread.",
+      ku: "پەنیر، زەیتوون، مورەبا، هەنگوین، تەماتە و خیار، لەگەڵ نان خراوەتەوە.",
+      tr: "Peynirler, zeytin, reçel, bal, domates ve salatalık, ekmekle servis edilir.",
+    },
+  },
+  {
+    slug: "omelette",
+    categoryId: "breakfast",
+    price: 7500,
+    badges: ["vegetarian"],
+    name: { en: "Omelette", ku: "ئۆمێلێت", tr: "Omlet" },
+    description: {
+      en: "A fluffy three-egg omelette with cheese, herbs, and vegetables.",
+      ku: "ئۆمێلێتێکی سووکی سێ هێلکە لەگەڵ پەنیر، گیا و سەوزە.",
+      tr: "Peynir, otlar ve sebzelerle hazırlanan kabarık üç yumurtalı omlet.",
+    },
+  },
+  {
+    slug: "pancakes",
+    categoryId: "breakfast",
+    price: 7500,
+    badges: ["vegetarian"],
+    name: { en: "Pancakes", ku: "پانکەیک", tr: "Pankek" },
+    description: {
+      en: "Stacked buttermilk pancakes with maple syrup and butter.",
+      ku: "پانکەیکی بەرزکراوە لەگەڵ شەربەتی ماپڵ و کەرە.",
+      tr: "Akçaağaç şurubu ve tereyağıyla servis edilen katmanlı pankek.",
+    },
+  },
+  {
+    slug: "french-toast",
+    categoryId: "breakfast",
+    price: 8000,
+    badges: ["vegetarian"],
+    name: { en: "French Toast", ku: "فەرەنسی تۆست", tr: "Fransız Tostu" },
+    description: {
+      en: "Brioche soaked in vanilla custard, pan-seared golden and dusted with sugar.",
+      ku: "بریۆشی تێرکراو بە کرێمی ڤانیلا، برژاوی زێڕین و پرتووکراو بە شەکر.",
+      tr: "Vanilyalı krema ile ıslatılmış, altın rengi kızarmış ve şekerlenmiş brioche.",
+    },
+  },
+  {
+    slug: "shakshuka",
+    categoryId: "breakfast",
+    price: 9000,
+    badges: ["new", "vegetarian"],
+    name: { en: "Shakshuka", ku: "شەکشووکا", tr: "Shakshuka" },
+    description: {
+      en: "Eggs poached in a spiced tomato and pepper sauce, served with bread.",
+      ku: "هێلکە کوڵاوە لە سۆسی تەماتەی بۆنخۆش و بیبەر، لەگەڵ نان خراوەتەوە.",
+      tr: "Baharatlı domates ve biber sosunda pişmiş yumurta, ekmekle servis edilir.",
+    },
+  },
+  {
+    slug: "labneh-zaatar-plate",
+    categoryId: "breakfast",
+    price: 8500,
+    badges: ["vegetarian"],
+    name: { en: "Labneh & Za'atar Plate", ku: "پلێتی لەبنە و زەعتەر", tr: "Labne ve Zahter Tabağı" },
+    description: {
+      en: "Creamy strained yogurt drizzled with olive oil and za'atar.",
+      ku: "مۆستی چڕی کرێمی تێکەڵ بە زەیتی زەیتوون و زەعتەر.",
+      tr: "Zeytinyağı ve zahterle süslenmiş kremamsı süzme yoğurt.",
+    },
+  },
+  {
+    slug: "breakfast-burrito",
+    categoryId: "breakfast",
+    price: 9500,
+    name: { en: "Breakfast Burrito", ku: "بوریتۆی بەیانی", tr: "Kahvaltı Buritosu" },
+    description: {
+      en: "Scrambled eggs, sausage, and cheese wrapped in a warm tortilla.",
+      ku: "هێلکەی سوورکراوە، سۆسیس و پەنیر پێچراو لەناو تۆرتیلایەکی گەرم.",
+      tr: "Çırpılmış yumurta, sosis ve peynirle sarılmış sıcak tortilla.",
+    },
+  },
+  {
+    slug: "granola-bowl",
+    categoryId: "breakfast",
+    price: 7000,
+    badges: ["vegetarian"],
+    name: { en: "Granola Bowl", ku: "کاسەی گرانۆلا", tr: "Granola Kasesi" },
+    description: {
+      en: "House granola with yogurt, honey, and seasonal fruit.",
+      ku: "گرانۆلای ماڵەوە لەگەڵ مۆست، هەنگوین و میوەی وەرزی.",
+      tr: "Ev yapımı granola, yoğurt, bal ve mevsim meyveleriyle.",
+    },
+  },
+  {
+    slug: "smoked-salmon-toast",
+    categoryId: "breakfast",
+    price: 11000,
+    badges: ["popular"],
+    name: { en: "Smoked Salmon Toast", ku: "تۆستی ماسی دووکەڵدراو", tr: "Füme Somonlu Tost" },
+    description: {
+      en: "Sourdough toast with cream cheese, smoked salmon, and dill.",
+      ku: "تۆستی نانی ترشک لەگەڵ کرێم چیز، ماسی دووکەڵدراو و شیوید.",
+      tr: "Krem peynir, füme somon ve dereotu ile ekşi mayalı tost.",
+    },
+  },
+];

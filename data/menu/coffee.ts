@@ -1,0 +1,185 @@
+import type { MenuItem } from "@/types/menu";
+
+export const coffee: MenuItem[] = [
+  {
+    slug: "espresso",
+    categoryId: "coffee",
+    price: 3000,
+    badges: ["popular"],
+    name: { en: "Espresso", ku: "ئێسپرێسۆ", tr: "Espresso" },
+    description: {
+      en: "A concentrated shot of rich, full-bodied espresso, pulled to order.",
+      ku: "شۆتێکی چڕی قاوەی ئێسپرێسۆ، بەپێی داواکاریت دروستدەکرێت.",
+      tr: "Sipariş üzerine hazırlanan, yoğun ve dolgun gövdeli bir espresso shotu.",
+    },
+  },
+  {
+    slug: "double-espresso",
+    categoryId: "coffee",
+    price: 3500,
+    name: { en: "Double Espresso", ku: "دەبڵ ئێسپرێسۆ", tr: "Dubl Espresso" },
+    description: {
+      en: "Two shots of espresso for a bolder, longer-lasting lift.",
+      ku: "دوو شۆتی ئێسپرێسۆ بۆ وزەیەکی بەهێزتر و بەردەوامتر.",
+      tr: "Daha güçlü ve kalıcı bir enerji için çift shot espresso.",
+    },
+  },
+  {
+    slug: "americano",
+    categoryId: "coffee",
+    price: 3500,
+    name: { en: "Americano", ku: "ئەمریکانۆ", tr: "Amerikano" },
+    description: {
+      en: "Espresso lengthened with hot water for a smooth, light body.",
+      ku: "ئێسپرێسۆ لەگەڵ ئاوی گەرم درێژکراوەتەوە بۆ تامێکی سووک و نەرم.",
+      tr: "Sıcak suyla uzatılmış, hafif ve yumuşak içimli espresso.",
+    },
+  },
+  {
+    slug: "cappuccino",
+    categoryId: "coffee",
+    price: 4000,
+    badges: ["popular"],
+    name: { en: "Cappuccino", ku: "کاپوچینۆ", tr: "Kapuçino" },
+    description: {
+      en: "Espresso, steamed milk, and a deep layer of silky foam.",
+      ku: "ئێسپرێسۆ، شیری هەڵمدراو و چینێکی قووڵ لە کەفی نەرم.",
+      tr: "Espresso, buharda ısıtılmış süt ve yoğun bir kadife köpük katmanı.",
+    },
+  },
+  {
+    slug: "flat-white",
+    categoryId: "coffee",
+    price: 4500,
+    name: { en: "Flat White", ku: "فلات وایت", tr: "Flat White" },
+    description: {
+      en: "A velvety espresso drink with steamed milk and minimal foam.",
+      ku: "خواردنەوەیەکی ئێسپرێسۆیی مەخمەڵین لەگەڵ شیری هەڵمدراو و کەفێکی کەم.",
+      tr: "İpeksi dokulu, az köpüklü buharlı süt ile hazırlanan espresso içeceği.",
+    },
+  },
+  {
+    slug: "latte",
+    categoryId: "coffee",
+    price: 4500,
+    name: { en: "Latte", ku: "لاتێ", tr: "Latte" },
+    description: {
+      en: "Espresso balanced with steamed milk and a whisper of foam.",
+      ku: "ئێسپرێسۆ بە باڵانسێکی جوان لەگەڵ شیری هەڵمدراو و کەفێکی سووک.",
+      tr: "Buharlı süt ve ince bir köpükle dengelenmiş espresso.",
+    },
+  },
+  {
+    slug: "cortado",
+    categoryId: "coffee",
+    price: 4000,
+    name: { en: "Cortado", ku: "کۆرتادۆ", tr: "Cortado" },
+    description: {
+      en: "Equal parts espresso and warm milk for a compact, balanced cup.",
+      ku: "بەشێکی یەکسان ئێسپرێسۆ و شیری گەرم بۆ فینجانێکی بچووک و باڵانسدار.",
+      tr: "Eşit oranda espresso ve ılık sütle hazırlanan dengeli, küçük bir kahve.",
+    },
+  },
+  {
+    slug: "mocha",
+    categoryId: "coffee",
+    price: 4800,
+    name: { en: "Mocha", ku: "مۆکا", tr: "Mokka" },
+    description: {
+      en: "Espresso and steamed milk meet rich chocolate for a cozy cup.",
+      ku: "ئێسپرێسۆ و شیری هەڵمدراو لەگەڵ چۆکلێتی دەوڵەمەند بۆ فینجانێکی گەرم و خۆش.",
+      tr: "Espresso ve buharlı sütün zengin çikolatayla buluştuğu sıcacık bir kahve.",
+    },
+  },
+  {
+    slug: "macchiato",
+    categoryId: "coffee",
+    price: 4000,
+    name: { en: "Macchiato", ku: "ماکیاتۆ", tr: "Macchiato" },
+    description: {
+      en: "A shot of espresso touched with a whisper of steamed milk foam.",
+      ku: "شۆتێکی ئێسپرێسۆ بە دەستکردنی کەمێک کەفی شیری هەڵمدراو.",
+      tr: "Bir dokunuş buharlı süt köpüğüyle taçlandırılmış bir espresso shotu.",
+    },
+  },
+  {
+    slug: "spanish-latte",
+    categoryId: "coffee",
+    price: 5000,
+    badges: ["popular"],
+    name: { en: "Spanish Latte", ku: "لاتێی ئیسپانی", tr: "İspanyol Latte" },
+    description: {
+      en: "Espresso with condensed and steamed milk for a silky, sweet finish.",
+      ku: "ئێسپرێسۆ لەگەڵ شیری چڕکراوە و هەڵمدراو بۆ کۆتاییەکی مەخمەڵین و شیرین.",
+      tr: "Yoğunlaştırılmış ve buharlı sütle hazırlanan, ipeksi ve tatlı bir espresso.",
+    },
+  },
+  {
+    slug: "caramel-latte",
+    categoryId: "coffee",
+    price: 5000,
+    name: { en: "Caramel Latte", ku: "لاتێی کارامێل", tr: "Karamel Latte" },
+    description: {
+      en: "Our classic latte swirled with smooth, buttery caramel.",
+      ku: "لاتێی کلاسیکمان تێکەڵ بە کارامێلی نەرم و کەرەیی.",
+      tr: "Klasik lattemiz, yumuşak ve tereyağlı karamelle harmanlandı.",
+    },
+  },
+  {
+    slug: "vanilla-latte",
+    categoryId: "coffee",
+    price: 5000,
+    name: { en: "Vanilla Latte", ku: "لاتێی ڤانیلا", tr: "Vanilyalı Latte" },
+    description: {
+      en: "A comforting latte sweetened with real vanilla syrup.",
+      ku: "لاتێیەکی ئارامبەخش شیرینکراو بە شەربەتی ڤانیلای ڕەسەن.",
+      tr: "Gerçek vanilya şurubuyla tatlandırılmış huzur veren bir latte.",
+    },
+  },
+  {
+    slug: "hazelnut-latte",
+    categoryId: "coffee",
+    price: 5000,
+    name: { en: "Hazelnut Latte", ku: "لاتێی فندق", tr: "Fındıklı Latte" },
+    description: {
+      en: "Espresso and steamed milk rounded out with toasted hazelnut.",
+      ku: "ئێسپرێسۆ و شیری هەڵمدراو تەواوکراو بە تامی فندقی برژاو.",
+      tr: "Kavrulmuş fındık aromasıyla tamamlanan espresso ve buharlı süt.",
+    },
+  },
+  {
+    slug: "white-mocha",
+    categoryId: "coffee",
+    price: 5200,
+    badges: ["new"],
+    name: { en: "White Mocha", ku: "مۆکای سپی", tr: "Beyaz Mokka" },
+    description: {
+      en: "Espresso and white chocolate blended into a sweet, creamy cup.",
+      ku: "ئێسپرێسۆ و چۆکلێتی سپی تێکەڵکراو بۆ فینجانێکی شیرین و کرێمی.",
+      tr: "Espresso ve beyaz çikolatanın buluştuğu tatlı, kremamsı bir kahve.",
+    },
+  },
+  {
+    slug: "ristretto",
+    categoryId: "coffee",
+    price: 3200,
+    name: { en: "Ristretto", ku: "ریستریتۆ", tr: "Ristretto" },
+    description: {
+      en: "A short, intense espresso pull with a syrupy, concentrated body.",
+      ku: "شۆتێکی کورت و بەهێزی ئێسپرێسۆ بە قەوامێکی چڕ و سیرووپی.",
+      tr: "Yoğun ve şurup kıvamında, kısa çekilmiş bir espresso.",
+    },
+  },
+  {
+    slug: "affogato",
+    categoryId: "coffee",
+    price: 5500,
+    badges: ["new"],
+    name: { en: "Affogato", ku: "ئافۆگاتۆ", tr: "Affogato" },
+    description: {
+      en: "A scoop of vanilla gelato drowned in a hot espresso shot.",
+      ku: "پارووێک لە بەستەڵەکی ڤانیلا خنکێنراو لەناو شۆتێکی گەرمی ئێسپرێسۆ.",
+      tr: "Sıcak bir espresso shotuna batırılmış bir top vanilyalı dondurma.",
+    },
+  },
+];

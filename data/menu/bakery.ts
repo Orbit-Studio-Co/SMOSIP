@@ -1,0 +1,200 @@
+import type { MenuItem } from "@/types/menu";
+
+export const bakery: MenuItem[] = [
+  {
+    slug: "croissant",
+    categoryId: "bakery",
+    price: 2200,
+    name: { en: "Croissant", ku: "کرواسان", tr: "Kruvasan" },
+    description: {
+      en: "A classic flaky croissant, baked fresh every morning.",
+      ku: "کرواسانێکی کلاسیکی چینچین، هەموو بەیانیێک تازە دروستدەکرێت.",
+      tr: "Her sabah taze pişirilen klasik, katlı kruvasan.",
+    },
+  },
+  {
+    slug: "butter-croissant",
+    categoryId: "bakery",
+    price: 2500,
+    badges: ["popular"],
+    name: { en: "Butter Croissant", ku: "کرواسانی کەرەیی", tr: "Tereyağlı Kruvasan" },
+    description: {
+      en: "An all-butter croissant with a crisp shell and airy layers.",
+      ku: "کرواسانێکی تەواو کەرەیی بە توێکڵێکی ترسکە و چینی سووک.",
+      tr: "Çıtır kabuklu, hafif katmanlı, tamamen tereyağlı kruvasan.",
+    },
+  },
+  {
+    slug: "chocolate-croissant",
+    categoryId: "bakery",
+    price: 2800,
+    name: { en: "Chocolate Croissant", ku: "کرواسانی چۆکلێت", tr: "Çikolatalı Kruvasan" },
+    description: {
+      en: "Buttery croissant dough wrapped around dark chocolate batons.",
+      ku: "هەویری کرواسانی کەرەیی پێچراو بەدەوری تیرەی چۆکلێتی تاریک.",
+      tr: "Bitter çikolata çubuklarıyla sarılmış tereyağlı kruvasan hamuru.",
+    },
+  },
+  {
+    slug: "almond-croissant",
+    categoryId: "bakery",
+    price: 3000,
+    name: { en: "Almond Croissant", ku: "کرواسانی بادام", tr: "Bademli Kruvasan" },
+    description: {
+      en: "Twice-baked croissant filled with almond cream and toasted flakes.",
+      ku: "کرواسانێکی دوو جار برژاو پڕکراو بە کرێمی بادام و پووش.",
+      tr: "İki kez pişirilmiş, badem kremalı ve kavrulmuş badem parçacıklı kruvasan.",
+    },
+  },
+  {
+    slug: "cheese-danish",
+    categoryId: "bakery",
+    price: 2800,
+    name: { en: "Cheese Danish", ku: "دانیشی پەنیر", tr: "Peynirli Danish" },
+    description: {
+      en: "Flaky Danish pastry filled with sweet, creamy cheese.",
+      ku: "شیرینی چینچینی دانیش پڕکراو بە پەنیری شیرین و کرێمی.",
+      tr: "Tatlı, kremamsı peynir dolgulu katlı Danish hamur işi.",
+    },
+  },
+  {
+    slug: "cinnamon-roll",
+    categoryId: "bakery",
+    price: 3000,
+    badges: ["popular"],
+    name: { en: "Cinnamon Roll", ku: "ڕۆڵی دارچین", tr: "Tarçınlı Rulo" },
+    description: {
+      en: "Soft swirled dough with cinnamon sugar and cream cheese glaze.",
+      ku: "هەویرێکی نەرمی خڵیسکاو لەگەڵ شەکری دارچین و پۆشاکی کرێم چیز.",
+      tr: "Tarçın şekeri ve krem peynir sırlı, yumuşak sarma hamur.",
+    },
+  },
+  {
+    slug: "pain-au-chocolat",
+    categoryId: "bakery",
+    price: 2800,
+    name: { en: "Pain au Chocolat", ku: "پان ئۆ شۆکۆلا", tr: "Pain au Chocolat" },
+    description: {
+      en: "A rectangular laminated pastry folded around dark chocolate.",
+      ku: "شیرینیەکی چینچینی لاکێش پێچراو بەدەوری چۆکلێتی تاریک.",
+      tr: "Bitter çikolata etrafında katlanmış dikdörtgen katlı hamur işi.",
+    },
+  },
+  {
+    slug: "brioche",
+    categoryId: "bakery",
+    price: 2500,
+    name: { en: "Brioche", ku: "بریۆش", tr: "Brioche" },
+    description: {
+      en: "Enriched, golden bread with a soft, pillowy crumb.",
+      ku: "نانێکی زێڕین و دەوڵەمەند بە ناوەوەیەکی نەرم و بۆرانی.",
+      tr: "Altın rengi, yumuşak ve pofuduk içli zengin bir ekmek.",
+    },
+  },
+  {
+    slug: "muffins",
+    categoryId: "bakery",
+    price: 2500,
+    name: { en: "Muffins", ku: "مافین", tr: "Muffin" },
+    description: {
+      en: "Freshly baked classic muffins, soft and lightly domed.",
+      ku: "مافینی کلاسیکی تازە برژاو، نەرم و کەمێک قوباخراو.",
+      tr: "Taze pişmiş klasik muffin, yumuşak ve hafif kubbeli.",
+    },
+  },
+  {
+    slug: "cookies",
+    categoryId: "bakery",
+    price: 2200,
+    name: { en: "Cookies", ku: "کووکی", tr: "Kurabiye" },
+    description: {
+      en: "An assortment of freshly baked, buttery cookies.",
+      ku: "کۆمەڵێک کووکی تازە برژاوی کەرەیی.",
+      tr: "Taze pişmiş, tereyağlı çeşit çeşit kurabiye.",
+    },
+  },
+  {
+    slug: "brownies",
+    categoryId: "bakery",
+    price: 3000,
+    badges: ["popular"],
+    name: { en: "Brownies", ku: "بڕاونی", tr: "Brownie" },
+    description: {
+      en: "Dense, fudgy chocolate brownies with a crackled top.",
+      ku: "بڕاونی چۆکلێتی چڕ و نەرم بە ڕووکەشێکی شەقکراو.",
+      tr: "Yoğun, kıvamlı çikolatalı brownie, çıtır üst kabuklu.",
+    },
+  },
+  {
+    slug: "donuts",
+    categoryId: "bakery",
+    price: 2500,
+    name: { en: "Donuts", ku: "دۆناتس", tr: "Donut" },
+    description: {
+      en: "Pillowy fried donuts glazed with your choice of topping.",
+      ku: "دۆناتسی نەرم و سوورکراو، پۆشاوکراو بە دڵخوازی خۆت.",
+      tr: "Seçtiğiniz sosla kaplanmış, pofuduk kızarmış donut.",
+    },
+  },
+  {
+    slug: "pistachio-croissant",
+    categoryId: "bakery",
+    price: 3500,
+    badges: ["new"],
+    name: { en: "Pistachio Croissant", ku: "کرواسانی فستق", tr: "Fıstıklı Kruvasan" },
+    description: {
+      en: "Buttery croissant filled with pistachio cream and crushed nuts.",
+      ku: "کرواسانێکی کەرەیی پڕکراو بە کرێمی فستق و فستقی وردکراو.",
+      tr: "Fıstık kreması ve kırık fıstıkla doldurulmuş tereyağlı kruvasan.",
+    },
+  },
+  {
+    slug: "blueberry-muffin",
+    categoryId: "bakery",
+    price: 2800,
+    name: { en: "Blueberry Muffin", ku: "مافینی بلوبێری", tr: "Yaban Mersinli Muffin" },
+    description: {
+      en: "Moist muffin studded with juicy blueberries.",
+      ku: "مافینێکی تەڕ پڕ لە بلوبێری ئاودار.",
+      tr: "Sulu yaban mersinleriyle dolu, nemli muffin.",
+    },
+  },
+  {
+    slug: "chocolate-chip-cookies",
+    categoryId: "bakery",
+    price: 2500,
+    name: {
+      en: "Chocolate Chip Cookies",
+      ku: "کووکی پارچە چۆکلێت",
+      tr: "Çikolata Parçacıklı Kurabiye",
+    },
+    description: {
+      en: "Chewy cookies loaded with melty chocolate chips.",
+      ku: "کووکییەکی نەرم پڕ لە پارچە چۆکلێتی تواوە.",
+      tr: "Eriyen çikolata parçacıklarıyla dolu, yumuşak dokulu kurabiye.",
+    },
+  },
+  {
+    slug: "pretzel-croissant",
+    categoryId: "bakery",
+    price: 3200,
+    badges: ["new"],
+    name: { en: "Pretzel Croissant", ku: "کرواسانی پرێتزڵ", tr: "Kruvasan Pretzel" },
+    description: {
+      en: "A croissant with a golden, salted pretzel crust.",
+      ku: "کرواسانێک بە توێکڵێکی زێڕین و پرێتزڵی خوێدار.",
+      tr: "Altın rengi, tuzlu pretzel kabuklu bir kruvasan.",
+    },
+  },
+  {
+    slug: "eclair",
+    categoryId: "bakery",
+    price: 3200,
+    name: { en: "Éclair", ku: "ئیکلێر", tr: "Ekler" },
+    description: {
+      en: "Choux pastry filled with cream and topped with chocolate glaze.",
+      ku: "شیرینی شۆ پڕکراو بە کرێم و ڕووپۆشکراو بە پۆشاکی چۆکلێت.",
+      tr: "Krema dolgulu, çikolata sırlı choux hamur işi.",
+    },
+  },
+];
